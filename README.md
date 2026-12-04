@@ -21,3 +21,15 @@ programming fundamentals and build projects.
 A Python program that accepts student details
 and marks, assigns grades, and checks result
 indicators and scholarship eligibility.
+
+## Day 3 - Loops and Number Guessing Game
+
+- For loops
+- While loops
+- Range function
+- Break and continue
+- Nested loops
+- Accumulator pattern
+- Pattern printing
+- Number Guessing Game
+- Attempt limits and edge-case testing
