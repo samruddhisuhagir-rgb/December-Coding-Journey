@@ -33,3 +33,27 @@ indicators and scholarship eligibility.
 - Pattern printing
 - Number Guessing Game
 - Attempt limits and edge-case testing
+
+
+## Day 4 - Python Functions
+
+Topics covered:
+- Defining and calling functions
+- Parameters and arguments
+- Return vs print
+- Default arguments
+- Keyword arguments
+- Local and global variables
+- Function reusability
+
+Mini-project:
+- Built a menu-driven calculator using four functions:
+  - Addition
+  - Subtraction
+  - Multiplication
+  - Division
+
+Additional concepts:
+- Handling division by zero
+- Handling invalid menu choices
+- Working with decimal and negative numbers
