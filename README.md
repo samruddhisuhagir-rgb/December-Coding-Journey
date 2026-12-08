@@ -57,3 +57,18 @@ Additional concepts:
 - Handling division by zero
 - Handling invalid menu choices
 - Working with decimal and negative numbers
+
+## Day 5 - Python Lists
+
+Topics covered:
+- Creating lists
+- Accessing items with indexes (starting at 0)
+- Changing list items
+- Adding items with `append()`
+- Removing items with `remove()`
+- Counting items with `len()`
+- Using a `for` loop to process list items
+
+Practice:
+- Created and updated a hobbies list
+- Created a study tasks list and printed its items and count
