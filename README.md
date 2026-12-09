@@ -72,3 +72,19 @@ Topics covered:
 Practice:
 - Created and updated a hobbies list
 - Created a study tasks list and printed its items and count
+
+## Day 6 - Python Dictionaries
+
+Topics covered:
+- Creating dictionaries with key-value pairs
+- Accessing, adding, and updating entries
+- Using `get()` with a default value
+- Checking keys with `in`
+- Viewing keys and values with `keys()` and `values()`
+- Looping through entries with `items()`
+- Removing entries with `pop()`
+
+Mini-project:
+- Built a subject marks tracker
+- Printed each subject and score
+- Calculated the average with `sum()` and `len()`
