@@ -88,3 +88,15 @@ Mini-project:
 - Built a subject marks tracker
 - Printed each subject and score
 - Calculated the average with `sum()` and `len()`
+
+## Day 7 - Python Tuples and Sets
+
+Topics covered:
+- Creating, indexing, and unpacking tuples
+- Using sets to store unique items
+- Adding, removing, and checking set items
+- Combining sets with union (`|`) and finding shared items with intersection (`&`)
+- Counting unique items with `len()`
+
+Practice:
+- Built a workshop attendance checker using a tuple and attendee sets
