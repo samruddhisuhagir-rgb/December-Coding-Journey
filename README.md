@@ -100,3 +100,14 @@ Topics covered:
 
 Practice:
 - Built a workshop attendance checker using a tuple and attendee sets
+
+## Day 8 - HTML Structure
+
+Topics covered:
+- HTML page structure with `html`, `head`, and `body`
+- Headings and paragraphs
+- Semantic elements: `header`, `main`, and `article`
+
+Project:
+- Started the CampusConnect page
+- Added two event listings
