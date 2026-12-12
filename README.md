@@ -111,3 +111,15 @@ Topics covered:
 Project:
 - Started the CampusConnect page
 - Added two event listings
+
+## Day 9 - CSS and HTML Navigation
+
+Topics covered:
+- Connecting an external stylesheet to an HTML page
+- Styling the page with CSS selectors and properties
+- Using a CSS class to style multiple event cards
+- Adding an in-page navigation link with `href` and a matching `id`
+
+Project:
+- Styled the CampusConnect page and event cards
+- Added a link that jumps to the upcoming events section

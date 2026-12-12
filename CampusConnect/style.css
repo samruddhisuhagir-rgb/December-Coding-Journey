@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #c3c4c7;
+  color: #1f2937;
+}
+.event-card {
+  background-color: white;
+  padding: 16px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
